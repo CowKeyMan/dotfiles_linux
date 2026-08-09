@@ -40,7 +40,7 @@ tasks:
   ollama:
     summary: Start ollama process
     cmds:
-      - ollama
+      - ollama serve
     env:
       OLLAMA_HOST: 127.0.0.1:11434
       OLLAMA_KEEP_ALIVE: 1h
@@ -54,6 +54,10 @@ tasks:
       # ollama run X
       # /set parameter num_ctx 16384
       # /save goekdenizguelmez/JOSIEFIED-Qwen3:8b-16k
+
+  ollama-create-models:
+    cmds:
+      - ollama create qwen2.5-coder:7b-ctx8192 -f ollama_modelfiles/qwen2.5-coder:7b-ctx8192.Modelfile
 
   docker-bash:
     summary: Exec into the ollama container

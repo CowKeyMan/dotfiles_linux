@@ -8,38 +8,17 @@
         "baseURL": "http://localhost:11434/v1"
       },
       "models": {
-        "qwen2.5-coder:7b": {
-          "name": "qwen2.5-coder:7b"
-        },
-        "qwen2.5-coder:7b-32k": {
-          "name": "qwen2.5-coder:7b-32k"
-        },
-        "goekdenizguelmez/JOSIEFIED-Qwen3:8b-8k": {
-          "name": "JOSIEFIED-Qwen3:8b-8k"
-        },
-        "carstenuhlig/omnicoder-9b": {
-          "name": "carstenuhlig/omnicoder-9b"
-        },
         "goekdenizguelmez/JOSIEFIED-Qwen3:8b-16k": {
           "name": "JOSIEFIED-Qwen3:8b-16k-7_6GB"
         },
-        "goekdenizguelmez/JOSIEFIED-Qwen3:8b-32k": {
-          "name": "JOSIEFIED-Qwen3:8b-32k"
+        "ndavat/Nanbeige4.2-3B": {
+          "name": "ndavat/Nanbeige4.2-3B"
         },
-        "qwen3.5:9b-16k": {
-          "name": "qwen3.5:9b-16k"
+        "gemma4-coder": {
+          "name": "gemma4-coder"
         },
-        "qwen3.5:4b-32k": {
-          "name": "qwen3.5:4b-32k-7GB"
-        },
-        "qwen3.5:4b-128k": {
-          "name": "qwen3.5:4b-128k-11GB"
-        },
-        "qwen3.5:4b-256k": {
-          "name": "qwen3.5:4b-256k-18GB"
-        },
-        "qwen3.5-abliterated:4b-32k-7GB": {
-          "name": "qwen3.5-abliterated:4b-32k-7GB"
+        "josified-qwen3-8b-coder-ctx-4096": {
+          "name": "josified-qwen3-8b-coder-ctx-4096"
         }
       }
     }
