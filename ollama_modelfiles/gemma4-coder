@@ -1,0 +1,22 @@
+# Pull the highly optimized Gemma 4 Edge model
+FROM gemma4:e4b
+
+# Set the context window to 16K (Leaves safe VRAM room on 8GB cards)
+PARAMETER num_ctx 16384
+
+# Control generation creativity (Lower values mean more accurate, reliable code)
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+
+# Adjust token constraints to prevent truncated code blocks
+PARAMETER num_predict 4096
+
+# Inject an expert software engineering persona
+SYSTEM """
+You are an expert, elite software development assistant. 
+Your goal is to provide clean, production-ready, and highly performant code.
+Always prioritize security, efficiency, and proper error handling.
+Keep explanations concise, crisp, and direct to save token space.
+If code can be written without external dependencies, prefer vanilla implementations.
+Always wrap code outputs in proper markdown language blocks.
+"""
