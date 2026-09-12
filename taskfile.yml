@@ -13,7 +13,6 @@ tasks:
       - chmod +x llvm.sh
       - sudo ./llvm.sh ${CLANG_VERSION} all
       - rm llvm.sh
-      - sudo rm -f /usr/bin/clang /usr/bin/clang++ /usr/bin/clang-tidy /usr/bin/clang-format
       - sudo ln -f -s /usr/bin/clang-${CLANG_VERSION} /usr/bin/clang
       - sudo ln -f -s /usr/bin/clangd-${CLANG_VERSION} /usr/bin/clangd
       - sudo ln -f -s /usr/bin/clang++-${CLANG_VERSION} /usr/bin/clang++
@@ -22,7 +21,7 @@ tasks:
       - sudo ln -f -s /usr/bin/llvm-ranlib-${CLANG_VERSION} /usr/bin/llvm-ranlib
       - sudo ln -f -s /usr/bin/llvm-ar-${CLANG_VERSION} /usr/bin/llvm-ar
     env:
-      CLANG_VERSION: 22
+      CLANG_VERSION: 23
 
   install-pip-requirements:
     summary: Install pip requirements, usually for language servers and formatters, etc.
