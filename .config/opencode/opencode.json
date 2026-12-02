@@ -1,57 +1,31 @@
 {
-  "$schema": "https://opencode.ai/config.json",
-  "provider": {
-    "ollama": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "Ollama (local)",
-      "options": {
-        "baseURL": "http://localhost:11434/v1"
-      },
-      "models": {
-        "goekdenizguelmez/JOSIEFIED-Qwen3:8b-16k": {
-          "name": "JOSIEFIED-Qwen3:8b-16k-7_6GB"
-        },
-        "ndavat/Nanbeige4.2-3B": {
-          "name": "ndavat/Nanbeige4.2-3B"
-        },
-        "gemma4-coder": {
-          "name": "gemma4-coder"
-        },
-        "josified-qwen3-8b-coder-ctx-4096": {
-          "name": "josified-qwen3-8b-coder-ctx-4096"
-        }
-      }
-    }
-  },
-  "model": "goekdenizguelmez/qwen3.5:4b-32k",
-  "permission": {
-    "edit": "ask",
-    "write": "ask",
-    "bash": {
-      "*": "ask",
-      "ls *": "allow",
-      "grep *": "allow",
-      "find *": "allow",
-      "cat *": "allow",
-      "task --list *": "allow",
-      "head *": "allow",
-      "sort *": "allow",
-      "rg *": "allow",
-      "tail *": "allow",
-      "git ls-tree *": "allow",
-      "git show *": "allow",
-      "git fetch *": "allow",
-      "git status *": "allow",
-      "git diff *": "allow",
-      "git log *": "allow",
-      "xargs grep *": "allow",
-      "uv sync *": "allow",
-      "wc *": "allow",
-      "sed *": "allow",
-      "cut *": "allow",
-      "echo *": "allow",
-      "print *": "allow"
-    }
-  },
-  "share": "disabled"
+  "$schema": "https://raw.githubusercontent.com/opencode-ai/opencode/refs/heads/main/opencode-schema.json",
+  "permission": [
+    {"action": "edit", "resource": "*", "effect": "ask" },
+    {"action": "shell", "resource": "*", "effect": "ask" },
+    {"action": "shell", "resource": "ls *", "effect": "allow" },
+    {"action": "shell", "resource": "grep *", "effect": "allow" },
+    {"action": "shell", "resource": "find *", "effect": "allow" },
+    {"action": "shell", "resource": "cat *", "effect": "allow" },
+    {"action": "shell", "resource": "task --list *", "effect": "allow" },
+    {"action": "shell", "resource": "head *", "effect": "allow" },
+    {"action": "shell", "resource": "sort *", "effect": "allow" },
+    {"action": "shell", "resource": "rg *", "effect": "allow" },
+    {"action": "shell", "resource": "tail *", "effect": "allow" },
+    {"action": "shell", "resource": "git ls-tree *", "effect": "allow" },
+    {"action": "shell", "resource": "git show *", "effect": "allow" },
+    {"action": "shell", "resource": "git fetch *", "effect": "allow" },
+    {"action": "shell", "resource": "git status *", "effect": "allow" },
+    {"action": "shell", "resource": "git diff *", "effect": "allow" },
+    {"action": "shell", "resource": "git log *", "effect": "allow" },
+    {"action": "shell", "resource": "xargs grep *", "effect": "allow" },
+    {"action": "shell", "resource": "uv sync *", "effect": "allow" },
+    {"action": "shell", "resource": "wc *", "effect": "allow" },
+    {"action": "shell", "resource": "sed *", "effect": "allow" },
+    {"action": "shell", "resource": "cut *", "effect": "allow" },
+    {"action": "shell", "resource": "echo *", "effect": "allow" },
+    {"action": "shell", "resource": "print *", "effect": "allow" }
+  ],
+  "share": "disabled",
+  "snapshots": false
 }
