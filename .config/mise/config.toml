@@ -27,8 +27,8 @@ usage = "latest"
 uv = "latest"
 yamlfmt = "latest"
 ty = "latest"
-omnisharp = "latest"
 github-cli = "latest"
+kubectl = "latest"
 ninja = "latest"
 slang = "latest"
 ripgrep = "latest"
@@ -44,3 +44,6 @@ minimum_release_age = "7d"
 
 [settings.python]
 uv_venv_auto = "source"
+
+[env]
+UV_SYSTEM_CERTS = "true"

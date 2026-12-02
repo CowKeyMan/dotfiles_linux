@@ -121,7 +121,9 @@ export HISTCONTROL=ignoreboth:erasedups
 export HISTSIZE=100000
 export HISTFILESIZE=100000
 
-. "$HOME/.cargo/env"
+if [ -d "$HOME/.cargo/env" ]; then
+  . "$HOME/.cargo/env"
+fi
 
 # Use red color for stderr when this command (Usage: color <command>)
 color()(set -o pipefail;"$@" 2> >(sed $'s,.*,\e[31m&\e[m,'>&2))
@@ -139,7 +141,6 @@ alias ex="explorer.exe ."
 alias gits="git status"
 alias vim=nvim
 alias ex="explorer.exe ."
-alias tf="terraform"
 alias k="fc -s"
 
 #add clang to path
@@ -158,8 +159,6 @@ export BROWSER=wslview
 
 ulimit -c 0
 
-. <(kubectl completion bash)  # completion for kubectl
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
@@ -174,6 +173,8 @@ eval "$(/home/${USER}/.local/bin/mise activate bash)"
 eval "$(mise completion bash --include-bash-completion-lib)"
 eval "$(fzf --bash)"
 alias gitam="git commit --am --no-edit"
+
+. <(kubectl completion bash)  # completion for kubectl
 
 if [ -e "${HOME}/.local/share/mise/installs/task/latest/completion/bash/task.bash" ]; then
   source "${HOME}/.local/share/mise/installs/task/latest/completion/bash/task.bash"

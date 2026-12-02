@@ -1,8 +1,10 @@
 [diff]
-tool = vimdiff
+tool = nvimdiff
 
 [core]
 editor = nvim
+autocrlf = input
+eol = lf
 
 [pull]
 rebase = true
