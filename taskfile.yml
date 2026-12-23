@@ -27,7 +27,7 @@ tasks:
     summary: Install pip requirements, usually for language servers and formatters, etc.
     cmds:
       - uv venv
-      - uv pip install -r ruff ty cmake-language-server cmakelang pynvim
+      - uv tool install -r ruff ty cmake-language-server cmakelang pynvim pre-commit
 
   install-vim-lsps:
     summary: Install the nvim lsps that are annoying to install by more savoury means
