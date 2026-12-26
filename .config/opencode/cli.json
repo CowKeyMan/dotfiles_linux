@@ -12,5 +12,8 @@
   "keybinds": {
     "session.tab.next": "alt+j",
     "session.tab.previous": "alt+k"
+  },
+  "debug": {
+    "devtools": false
   }
 }

@@ -24,7 +24,8 @@
     {"action": "shell", "resource": "sed *", "effect": "allow" },
     {"action": "shell", "resource": "cut *", "effect": "allow" },
     {"action": "shell", "resource": "echo *", "effect": "allow" },
-    {"action": "shell", "resource": "print *", "effect": "allow" }
+    {"action": "shell", "resource": "print *", "effect": "allow" },
+    {"action": "shell", "resource": "true", "effect": "allow" }
   ],
   "share": "disabled",
   "snapshots": false
